@@ -7,4 +7,4 @@ Drops records which have na values in either decimalLatitude or decimalLongitude
 Imports a new world map from the "rworldmap" library and uses these columns to plot species occurrence points. 
 I plotted the following map for the species "Panthera tigris".
 
-
+[[Solutions-to-Species-Range-Maps-in-R/Panthera tigris Convex Hull Polygon.png[]]]
